@@ -1,0 +1,109 @@
+*{
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+}
+:root{
+  --main-ground-color:#5E503F;
+  --color: #C6AC8F;
+  --main-shadow-color:#7f4412;
+  --main-hover-color:#402009;
+  --main-body-color:#E0E1DD;
+}
+body{
+  background-color: var(--main-body-color);
+}
+nav{
+  width: 100%;
+  height: 10vh;
+  background-color: var(--main-ground-color ,black);
+  color: var(--color);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  box-shadow: 0px 3px 4px 1px  var(--main-shadow-color);
+  position: sticky;
+}
+.logo{
+  color: var(--color);
+  font-size: 4vh;
+  margin-right: 20%;
+}
+aside{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center; 
+  background-color: var(--main-ground-color);
+  height: 6vh;
+  width:100%;
+  margin-top: 5px;
+  position: sticky;
+  font-size: 15px;
+}
+aside a{
+  padding: 5px;
+}
+a{
+  color: var(--color);
+  padding: 10px;
+  transition-duration: .5s;
+  transition-delay: .2s;
+} 
+a:hover{
+  background-color: var(--main-ground-color);
+  border: 3px solid #5d3c13;
+}
+.phrase{
+  color: #5d3c13;
+  text-shadow: 2px 2px 4px #9f5b05;
+  display: flex;
+  justify-content: center;
+  margin: 15px 15px ;
+  font-size: 38px;
+  font-style: italic;
+}
+#fantasy-head, #psychology-head, #history-head, #best-seller-head{
+  display: flex;
+  align-content: center;
+  background-color:  var(--main-ground-color ,black);
+  color: var(--color);
+  box-shadow: 0px 3px 4px 1px var(--main-shadow-color);
+  height: 30px;
+  padding-left: 10px;
+}
+.fantasy, .history, .psychology, .best-seller{
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+  justify-items: center;
+  background-color: #F8F6FA;
+  gap: 14px 14px;
+}
+.book-card img{
+  width: 36vh;
+  height: 36vh;
+  padding: 5px;
+}
+.book-card {
+  background-color:  var(--main-ground-color ,black);
+  color: white;
+  padding: 10px;
+  margin: 13px;
+  border: 2px solid black;
+  border-radius: 8PX;
+  box-shadow: -1px 4px 9px 3px var(--main-shadow-color);
+  font-weight: bold;
+  text-transform: capitalize;
+  transition-duration: .5s;
+  transition-delay: .15s;
+}
+.book-card:hover {
+  transform: scale(1.08);
+}
+.add{
+  padding: 4px;
+  width: 50%;
+  color: white;
+  background-color: black;
+}
