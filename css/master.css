@@ -3,13 +3,14 @@
   outline: none;
   text-decoration: none;
 }
+
 :root{
-  --main-ground-color:#5E503F;
+  --main-ground-color: #5E503F;
   --color: #C6AC8F;
   --main-shadow-color:#7f4412;
-  --main-hover-color:#402009;
+  --main-nav-color:#402009;
   --main-body-color:#E0E1DD;
-}
+} 
 body{
   background-color: var(--main-body-color);
 }
@@ -29,7 +30,7 @@ nav{
   font-size: 4vh;
   margin-right: 20%;
 }
-aside{
+/*aside{
   display: flex;
   justify-content: space-evenly;
   align-items: center; 
@@ -42,15 +43,15 @@ aside{
 }
 aside a{
   padding: 5px;
-}
-a{
+}*/
+nav a{
   color: var(--color);
   padding: 10px;
   transition-duration: .5s;
   transition-delay: .2s;
 } 
-a:hover{
-  background-color: var(--main-ground-color);
+nav a:hover{
+  background-color: black;
   border: 3px solid #5d3c13;
 }
 .phrase{
@@ -61,6 +62,18 @@ a:hover{
   margin: 15px 15px ;
   font-size: 38px;
   font-style: italic;
+}
+.searching{
+  display: flex;
+  justify-content: center;
+  width: 80%;
+  height: 5vh;
+  margin: 10px auto;
+  padding: 10px 20px;
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0px 1px 4px 1px black;
 }
 #fantasy-head, #psychology-head, #history-head, #best-seller-head{
   display: flex;
@@ -81,8 +94,8 @@ a:hover{
   gap: 14px 14px;
 }
 .book-card img{
-  width: 36vh;
-  height: 36vh;
+  width: 35vh;
+  height: 35vh;
   padding: 5px;
 }
 .book-card {
@@ -99,11 +112,49 @@ a:hover{
   transition-delay: .15s;
 }
 .book-card:hover {
-  transform: scale(1.08);
+  transform: scale(1.06);
 }
 .add{
   padding: 4px;
   width: 50%;
   color: white;
   background-color: black;
+}
+.rating{
+  color: black;
+}
+footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+  width: 99%;
+  height: 20vh;
+  background-color: var(--main-nav-color);
+  margin-right: 20px;
+}
+i{
+  color: gold;
+}
+.social-media{
+  display: flex;
+  flex-direction: row;
+}
+.contact-us-footer{
+  color: #E0E1DD;
+}
+.social-media a{
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+  margin-right: 20px;
+  transition-duration: .5s;
+  transition-delay: .2s;
+  padding: 7px;
+}
+.social-media a:hover {
+  border: 2px solid #607D8B;
+  background-color: rgb(0 0 0);
+  color: rgb(255 255 255);
 }

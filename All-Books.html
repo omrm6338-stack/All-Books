@@ -5,6 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <link rel="stylesheet" href="css/master.css">
     <title>All Books</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><!--footer images link-->
   </head>
   <body>
     <nav><!-- links -->
@@ -17,15 +18,11 @@
       <a  href="">Category</a>
       <a  href="">Discussions</a>
       </nav><!-- links -->
-      <aside><!--side bar -->
-      <a href="#fantasy-head">Fantasy</a>
-      <a href="#history-head">History</a>
-      <a href="#psychology-head">Psychology</a>
-      <a href="#best-seller-head">Best Seller</a>
-      </aside><!--side bar-->
-    
 
     <div class="phrase">Read Today, Lead Tomorrow</div><!--phrase-->
+    <div class="search-container">
+      <input type="text" placeholder="Finde Your Book" class="searching" onkeyup="search()">
+    </div>
 
     <h2 id="fantasy-head">Fantasy</h2><!--fantasy head (h2)-->
 
@@ -35,9 +32,7 @@
         <p class="photo-info">a wizard of earthsea </p><!--card div end-->
         <p class="price">LE 432</p>
         <p class="stock">in stock</p>
-      <div class="counter">
-        <button class="add">add to cart  </button>
-      </div>
+        <p class="rating"> Rating: &#9733 &#9733 &#9733 &#9733</p>
       </div>
       
       <div class="book-card"><!--card div start-->
@@ -45,7 +40,7 @@
         <p class="photo-info">gideon the ninth </p><!--card div end-->
         <p class="price">LE 500</p>
         <p class="stock">in stock</p>
-      <button class="add">add to cart </button>
+      <p class="rating"> Rating: &#9733 &#9733 &#9733 &#9733</p>
       </div>
 
     <div class="book-card"><!--card div start-->
@@ -53,7 +48,7 @@
       <p class="photo-info">jade city </p><!--card div end-->
       <p class="price">LE 675</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating"> Rating: &#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -61,7 +56,7 @@
       <p class="photo-info">king of kings </p><!--card div end-->
       <p class="price">LE 765</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating"> Rating: &#9733 &#9733 &#9733 </p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -69,14 +64,14 @@
       <p class="photo-info">kings and sorcerers </p><!--card div end-->
       <p class="price">LE 200</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating"> Rating: &#9733 &#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div>
     <div class="book-card"><!--card div start-->
       <img src="css/images/fantasy-photos/north-in-the-night.jpg" alt="Book-Photo">
       <p class="photo-info">north in the night </p><!--card div end-->
       <p class="price">LE 799</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating"> Rating: &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -84,7 +79,7 @@
       <p class="photo-info">spinning silver </p><!--card div end-->
       <p class="price">LE 354</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating"> Rating: &#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -93,7 +88,7 @@
       <p class="price">LE 876</p>
       <p class="rating"><p class="stock">in stock</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating"> Rating: &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -101,7 +96,7 @@
       <p class="photo-info">the starless sea </p>
       <p class="price">LE 797</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div><!--card div end-->
 
     <div class="book-card"><!--card div start-->
@@ -109,7 +104,7 @@
       <p class="photo-info">the way of kings </p>
       <p class="price">LE 654</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div><!--card div end-->
 
     </div><!--main div-->
@@ -122,7 +117,7 @@
         <p class="photo-info">a tale of two cities </p><!--card div end-->
         <p class="price">LE 390</p>
         <p class="stock">in stock</p>
-        <button class="add">add to cart  </button>
+        <p class="rating">&#9733 &#9733  &#9733</p>
       </div>
       
       <div class="book-card"><!--card div start-->
@@ -130,7 +125,7 @@
         <p class="photo-info">all the light we cannot see </p><!--card div end-->
         <p class="price">LE 345</p>
         <p class="stock">in stock</p>
-        <button class="add">add to cart  </button>
+        <p class="rating">&#9733  &#9733 &#9733 &#9733</p>
       </div>
 
     <div class="book-card"><!--card div start-->
@@ -138,7 +133,7 @@
       <p class="photo-info">memoires of geisha</p><!--card div end-->
       <p class="price">LE 543</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733  &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -146,7 +141,7 @@
       <p class="photo-info">the book thief </p><!--card div end-->
       <p class="price">LE 100</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -154,14 +149,14 @@
       <p class="photo-info">the herror </p><!--card div end-->
       <p class="price">LE 867</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div>
     <div class="book-card"><!--card div start-->
       <img src="css/images/history-photos/the-last-kingdom.webp" alt="Book-Photo">
       <p class="photo-info">the last kingdom </p><!--card div end-->
       <p class="price">LE 458</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -169,7 +164,7 @@
       <p class="photo-info">the luminaries </p><!--card div end-->
       <p class="price">LE 490</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733  &#9733 &#9733 </p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -177,7 +172,7 @@
       <p class="photo-info">the name of the rose </p><!--card div end-->
       <p class="price">LE 850</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -185,7 +180,7 @@
       <p class="photo-info">the physician </p>
       <p class="price">LE 745</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 </p>
     </div><!--card div end-->
 
     <div class="book-card"><!--card div start-->
@@ -193,7 +188,7 @@
       <p class="photo-info">the shadow of the wind </p>
       <p class="price">LE 432</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div><!--card div end-->
 
     </div><!--main div-->
@@ -206,7 +201,7 @@
         <p class="photo-info">emotional intelligence </p><!--card div end-->
         <p class="price">LE 390</p>
         <p class="stock">in stock</p>
-        <button class="add">add to cart  </button>
+        <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
       </div>
       
       <div class="book-card"><!--card div start-->
@@ -214,7 +209,7 @@
         <p class="photo-info">Man and His Symbols </p><!--card div end-->
         <p class="price">LE 345</p>
         <p class="stock">in stock</p>
-        <button class="add">add to cart  </button>
+        <p class="rating">&#9733 &#9733 &#9733</p>
       </div>
 
     <div class="book-card"><!--card div start-->
@@ -222,7 +217,7 @@
       <p class="photo-info">Mans Search for Meaning</p><!--card div end-->
       <p class="price">LE 543</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -230,7 +225,7 @@
       <p class="photo-info">The Man Who Mistook His Wife for a Hat </p><!--card div end-->
       <p class="price">LE 100</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -238,14 +233,14 @@
       <p class="photo-info">the power of now </p><!--card div end-->
       <p class="price">LE 867</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div>
     <div class="book-card"><!--card div start-->
       <img src="css/images/psychology-photos/the-power-of-your-subconscious-mind.jpg" alt="Book-Photo">
       <p class="photo-info">the power of your subconscious mind </p><!--card div end-->
       <p class="price">LE 458</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -253,7 +248,7 @@
       <p class="photo-info">thinking fast and slow </p>
       <p class="price">LE 745</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div><!--card div end-->
 
     <div class="book-card"><!--card div start-->
@@ -261,7 +256,7 @@
       <p class="photo-info">why we sleep </p>
       <p class="price">LE 1002</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart</button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div><!--card div end-->
 
     </div><!--main div-->
@@ -274,7 +269,7 @@
       <p class="photo-info">Mans Search for Meaning</p>
       <p class="price">LE 543</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -282,7 +277,7 @@
       <p class="photo-info">jade city </p><!--card div end-->
       <p class="price">LE 100</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -290,14 +285,14 @@
       <p class="photo-info">the book thief</p><!--card div end-->
       <p class="price">LE 867</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733</p>
     </div>
     <div class="book-card"><!--card div start-->
       <img src="css/images/psychology-photos/the-power-of-your-subconscious-mind.jpg" alt="Book-Photo">
       <p class="photo-info">the power of your subconscious mind </p><!--card div end-->
       <p class="price">LE 458</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733</p>
     </div>
 
     <div class="book-card"><!--card div start-->
@@ -305,7 +300,7 @@
       <p class="photo-info">the physician</p>
       <p class="price">LE 745</p>
       <p class="stock">out of stock</p>
-      <button class="add">add to cart  </button>
+      <p class="rating">&#9733 &#9733 &#9733</p>
     </div><!--card div end-->
 
     <div class="book-card"><!--card div start-->
@@ -313,17 +308,24 @@
       <p class="photo-info">why we sleep </p>
       <p class="price">LE 1002</p>
       <p class="stock">in stock</p>
-      <button class="add">add to cart</button>
+      <p class="rating">&#9733 &#9733 &#9733 &#9733 &#9733</p>
     </div><!--card div end-->
 
     </div><!--main div-->
     <hr><!--###########################################################################################################-->
-
-
-
-
-
-
 <script src="main.js"></script>
   </body>
+  <footer>
+  <div class="main-footer">
+    <div class="contact-us-footer">
+      <p><i class="fa-solid fa-phone"></i> +201017214996 </p>
+      <p><i class="fa-solid fa-envelope"></i> Email: Omrm6523@gmail.com</p>
+    </div>
+    <div class="social-media">
+      <a href="https://www.FaceBook.com"><i class="fa-brands fa-facebook" ></i> FaceBook</a>
+      <a href="https://www.youtube.com" ><i class="fa-brands fa-youtube"></i>Youtube</a>
+      <a href="https://www.instagram.com" ><i class="fa-brands fa-instagram " ></i>Instagram</a>
+    </div>
+  </div>
+  </footer>
 </html>
